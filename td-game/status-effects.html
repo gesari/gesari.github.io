@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<script type="text/javascript" src="/js/menu.js" defer></script>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Status Effects - Thymoran Dreams Codex</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="grid">
+        <!-- TopNav Bar Elements -->
+        <div class="topnav">
+            <!-- Links to Other Site Sections -->
+            <span class="topnavLinks">
+                <a href="../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M80-80v-440h80v80h80l119-395v-85h80v80h81v-80h80v80l120 400h80v-80h80v440H520v-200h-80v200H80Zm268-440h264l-24-80H372l-24 80Zm48-160h168l-24-80H420l-24 80ZM160-160h200v-200h240v200h200v-200H660l-24-80H324l-24 80H160v200Zm320-300Z"/>
+                    </svg>
+                    <span class="topnavIconText">Home</span>
+                </a> | 
+                <a href="/td-primer/primer.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6q47 0 91.5 10.5T440-278Zm40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q74 0 126 17t112 52q11 6 16.5 14t5.5 21v418q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-481q15 5 29.5 11t28.5 14q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59Zm140-240v-440l120-40v440l-120 40Zm-340-99Z"/>
+                    </svg>
+                    <span class="topnavIconText">Primer</span>
+                </a> | 
+                <a href="/td-game/gameland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M838-393q5-23 0-46t-15-45q-17 16-30 35.5T775-406q-5 23 .5 45.5T790-316q17-16 30-35t18-42ZM207-626q19 19 43.5 25t47.5-2l-19-19q-18-18-43-24.5t-48 1.5l19 19Zm73-180-79 78q36-3 71.5 9t63.5 40l19 19q8-23 3-48t-25-44l-53-54ZM823-80 357-544q-49 30-107 23.5T150-569L40-680l240-239 110 110q43 43 48.5 101T414-601l289 289q-8-26-10-54t3-56q6-30 20.5-56t34-48.5q19.5-22.5 44.5-41t52-32.5q39 48 60 105t9 117q-11 51-42.5 91T797-218l82 82-56 56ZM310-650Zm334 166-56-57 212-212v-47h-47L541-588l-57-56 236-236h160v160L644-484ZM142-92l-50-50q-12-12-12-28t12-28l116-117-88-88 28-28q23-23 57-23t57 23l4 5 48-48 57 56-48 48 47 47 48-48 56 57-48 48 5 4q23 23 23 57t-23 57l-28 28-88-88L198-92q-12 12-28 12t-28-12Z"/>
+                    </svg>
+                    <span class="topnavIconText">Game</span>
+                </a> | 
+                <a href="/td-setting/dreamland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M600-640 480-760l120-120 120 120-120 120Zm200 120-80-80 80-80 80 80-80 80ZM483-80q-84 0-157.5-32t-128-86.5Q143-253 111-326.5T79-484q0-146 93-257.5T409-880q-18 99 11 193.5T520-521q71 71 165.5 100T879-410q-26 144-138 237T483-80Zm0-80q88 0 163-44t118-121q-86-8-163-43.5T463-465q-61-61-97-138t-43-163q-77 43-120.5 118.5T159-484q0 135 94.5 229.5T483-160Zm-20-305Z"/>
+                    </svg>
+                    <span class="topnavIconText">Setting</span>
+                </a>
+            </span>
+
+            <!-- Section Title -->
+            <span class="topnavTitle">Thymoran Dreams Codex</span>
+        </div>
+
+
+
+        <!-- Table of Contents Area-->
+        <div class="sidenav">
+            <!-- Intradocument Directory -->
+
+            <!-- Button to toggle sidenav display on small screens -->
+            <button class="sidenavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <!-- Links to topics within localContent -->
+            <ul class="sidenavLinks">
+                <li class="sidenavHead">Table of Contents</li>
+                <!-- Removing Effects -->
+                <li><a href="#removing_effects">Removing Effects</a></li>
+                <!-- Types of Effects -->
+                <li class="dropdownContainer">
+                    <a href="#types_of_effects" class="dropdownToggle">Types of 
+                        <span class="nowrapSpan">Effects
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#addled">Addled</a></li>
+                        <li><a href="#assailed">Assailed</a></li>
+                        <li><a href="#confused">Confused</a></li>
+                        <li><a href="#dazed">Dazed</a></li>
+                        <li><a href="#disrupted">Disrupted</a></li>
+                        <li><a href="#engaged">Engaged</a></li>
+                        <li><a href="#engulfed">Engulfed</a></li>
+                        <li><a href="#entangled">Entangled</a></li>
+                        <li><a href="#flaring">Flaring</a></li>
+                        <li><a href="#illuminated">Illuminated</a></li>
+                        <li><a href="#immobilized">Immobilized</a></li>
+                        <li><a href="#impaired">Impaired (Sensory)</a></li>
+                        <li><a href="#obscured">Obscured</a></li>
+                        <li><a href="#off_balance">Off-Balance</a></li>
+                        <li><a href="#polymorphed">Polymorphed</a></li>
+                        <li><a href="#projected">Projected</a></li>
+                        <li><a href="#rent">Rent</a></li>
+                        <li><a href="#restrained">Restrained</a></li>
+                        <li><a href="#sundered">Sundered</a></li>
+                        <li><a href="#suppressed">Suppressed</a></li>
+                        <li><a href="#suspended">Suspended</a></li>
+                    </ul>
+                </li>
+                
+            </ul>
+        </div>
+
+        <div class="rightnav">
+
+            <!-- Button to toggle rightnav display on small screens -->
+            <button class="rightnavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <!-- Intrasection Directory -->
+            <ul class="rightnavLinks">
+                <li class="rightnavHead">Codex Links</li>
+                <li><a href="gameland.html">Codex Base</a></li>
+                <li><a href="character-generator.html">Character Generator</a></li>
+                <li><a href="degrees-of-success.html">Degrees of Success</a></li>
+                <li><a href="actions.html">Actions</a></li>
+                <li><a href="status-effects.html">Status Effects</a></li>
+                <li><a href="exploration.html">Exploration</a></li>
+                <li><a href="dreamers.html">Dreamers</a></li>
+                <li><a href="statistics.html">Statistics</a></li>
+                <li><a href="style.html">Style</a></li>
+                <li><a href="attributes.html">Attributes</a></li>
+                <li><a href="items.html">Items</a></li>
+                <li><a href="azaian-magic.html">Azaian Magic</a></li>
+                <li><a href="spell-architecture-catalog.html">Spell Architecture Catalog</a></li>
+                <li><a href="specializations.html">Specializations</a></li>
+                <li><a href="companions.html">Companions</a></li>
+            </ul>
+        </div>
+
+        <div class="localContent">
+            <h2 class="localHead">Status Effects</h2>
+            <p class="localHeadBody">Many, if not most, Skills in the game apply status effects as a component of their usage, typically as a result of a Plus. There are 21 unique status effects in the game, and every entity can suffer the consequences of two distinct effects at a time. If a new status effect is successfully applied to an entity already afflicted with two other effects, one of the old effects may be overwritten, or application of the new status effect may be sacrificed for a +2 Potency boost on their action. Characters will often select abilities based specifically on which status effects they will hopefully inflict.</p>
+
+            <!-- Removing Effects -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="removing_effects">Removing Effects</h4>
+                <p class="sectionBody">Every status effect in the game may be removed via a Counter action, and effects being maintained via an active Channel may sometimes also be mitigated by interrupting the channeling entity. Additionally, stacking effects lose a single stack of their effect when its penalty is applied to an action: a stack of Entangled is removed when an affected entity executes a Movement action, for instance.</p>
+            </div>
+
+            <!-- Types of Effects -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="types_of_effects">Types of Effects</h4>
+                <p class="sectionBody">Generally, if a character has access to a Skill which allows them the ability to inflict a specific Status Effect, the dreamer is thought of as understanding how to achieve such an effect. They may reproduce such Status Effects as they have access to via Free-Casting or other actions as they see fit.</p>
+            
+                <!-- Addled -->
+                <table class="skillTable">
+                    <caption id="addled">Addled</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Actions executed by the target which benefit from collegiate training modifiers all behave as though they were Free-Cast.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Addle</th>
+                            <td>Hollowform Style</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Jolt</th>
+                            <td>Conduction College, First Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lash</th>
+                            <td>Spirit Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Assailed -->
+                <table class="skillTable">
+                    <caption id="assailed">Assailed</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity's dice pools both suffer a -1 Polarity penalty.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Assail</th>
+                            <td>Legionnaire Style</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Impact</th>
+                            <td>Phantom 4-4 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lens Cannon</th>
+                            <td>Arcanomaton Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Confused -->
+                <table class="skillTable">
+                    <caption id="confused">Confused</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target must succeed against a Cognition check (opposed by the offensive stat of the entity which applied the effect) before being able to take any action.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Confusion</th>
+                            <td>Animism College, First Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Mesmerise</th>
+                            <td>Luminal Attunement</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Cognition Check Results</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Falter / Fail</th>
+                            <td>The action is not taken, but still expended.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Partial Success</th>
+                            <td>The action may be taken, but requires an extra action to do so; if the entity does not have the Action Economy to support this, the action is delayed until their next Faction Turn, at which point they are charged for the second action.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Full Success</th>
+                            <td>The action occurs as intended.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Plus</th>
+                            <td>The effect ends; if this check preceded a Counter action, the entity may elect to take a new action so long as they have no other Counterable effects upon them.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Dazed -->
+                <table class="skillTable">
+                    <caption id="dazed">Dazed</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity is unable to take reactions, and loses one turn from Action Economy per Round.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Daze</th>
+                            <td>Echomind Style</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Disrupted -->
+                <table class="skillTable">
+                    <caption id="disrupted">Disrupted</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target is unable to recover Vitality or Shield from any source.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Disrupt</th>
+                            <td>Hollowform Style</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Engaged -->
+                <table class="skillTable">
+                    <caption id="engaged">Engaged</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target has -1 Polarity on all checks made against anything except the entity with whom they are Engaged, and all hostile actions targeting the entity receive a +1 d20 Polarity bonus.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Engage</th>
+                            <td>Legionnaire Style</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Engulfed -->
+                <table class="skillTable">
+                    <caption id="engulfed">Engulfed</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target suffers half Potency damage for every action taken.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Engulf</th>
+                            <td>Farseer Style</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- Entangled -->
+                <table class="skillTable">
+                    <caption id="entangled">Entangled</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Stacking effect. Target entity's Movement action has a maximum distance of 1 unit while stacks remain; one stack removed per Movement action.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Aerial Bonds</th>
+                            <td>Sentinel 4-4 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Arc Vortex</th>
+                            <td>Conduction College, Third Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Azonian Anchor</th>
+                            <td>Arcanist 3-1 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Entomb</th>
+                            <td>Alchemist 4-3 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kinetic State</th>
+                            <td>Conduit 3-3 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Predatory Instinct</th>
+                            <td>Spiritist 2-1 Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Flaring -->
+                <table class="skillTable">
+                    <caption id="flaring">Flaring</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Checks initiated against target benefit from a +1 d20 Polarity bonus.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Dragonflame</th>
+                            <td>Alchemist 3-3 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Exposure</th>
+                            <td>Avatar Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Pulse</th>
+                            <td>Operative Swarm Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Illuminated -->
+                <table class="skillTable">
+                    <caption id="illuminated">Illuminated</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target glows with a faint luminescence and cannot be subject to any effects which alters another entity's perception of them.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lightburst</th>
+                            <td>Wisp Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Spotlight</th>
+                            <td>Perception College, Second Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Stage Lighting</th>
+                            <td>Perception College, Third Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Immobilized -->
+                <table class="skillTable">
+                    <caption id="immobilized">Immobilized</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target's next Movement action has a move speed of 0. Stacking.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Aerial Bonds</th>
+                            <td>Sentinel 4-4 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Entomb</th>
+                            <td>Alchemist 4-3 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Singularity</th>
+                            <td>Arcanist 4-1 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Stasis Field</th>
+                            <td>Operative 3-3 Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Impaired -->
+                <table class="skillTable">
+                    <caption id="impaired">Impaired</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Stacking effect; each stack represents a different sense that has been impaired. Target's d20 Polarity is set to a max of -2 for all checks involving an Impaired sense. This bonus increases in severity by 1 per additional Impaired sense. Application of Counter actions to this effect will allow the entity to specify which sensory impairment is being nullified.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Flare</th>
+                            <td>Luminary Projector Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Harvest</th>
+                            <td>Harmonics College, Third Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Phantasmagoria</th>
+                            <td>Luminary 3-3 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sensory Deprivation</th>
+                            <td>Perception College, First Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Obscured -->
+                <table class="skillTable">
+                    <caption id="obscured">Obscured</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Harvest</th>
+                            <td>Harmonics College, Third Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Veil</th>
+                            <td>Spirit Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Off-Balance -->
+                <table class="skillTable">
+                    <caption id="off_balance">Off-Balance</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target's Defense bonus does not apply to the next check made against them. In addition to being Countered, this effect is cleared after a hostile action is made against the target, or they are able to use a Movement action to move at least 2 units in order to regain their balance.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Aftershock</th>
+                            <td>Sentinel 3-1 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Charge</th>
+                            <td>Phantom 2-2 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Pressure</th>
+                            <td>Arcanomaton Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Sculpt</th>
+                            <td>Transmutation College, Third Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <!-- Polymorphed -->
+                <table class="skillTable">
+                    <caption id="polymorphed">Polymorphed</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity's form is altered: by default, they may only execute Counter and Movement actions, with limited ability to Interact based on form.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Polymorph</th>
+                            <td>Transmutation College, Second Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Projected -->
+                <table class="skillTable">
+                    <caption id="projected">Projected</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Stacking effect, max 2 stacks. Indicative of when an entity is astral projecting: one stack indicates that a target's consciousness is projected elsewhere, but they still retain a connection to their physical body which would allow them to feel physical sensations (such as someone trying to wake them up); two stacks indicates a target has been severed from their physical form and are unaware of anything happening to their body. Removing the first/final stack of Projected (where the character is still projecting but maintains awareness of their physical body) requires an action, but does not require a check; characters in this state may also have the effect removed if they are targeted by a hostile action, or if another entity actively attempts to rouse them. Characters suffering from two stacks of Projected must first succeed on a successful Counter check before being able to awaken, which costs an additional Action unless the Counter achieves a Plus Degree.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Assisted Projection</th>
+                            <td>Augury College, Third Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Astral Projection</th>
+                            <td>Augury College, First Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Invest Spirit</th>
+                            <td>Animism College, Third Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Rent -->
+                <table class="skillTable">
+                    <caption id="rent">Rent</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target suffers 1 Potency of damage per unit of Movement they travel.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Dive</th>
+                            <td>Sentinel 3-3 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Rend</th>
+                            <td>Echomind Style</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Restrained -->
+                <table class="skillTable">
+                    <caption id="restrained">Restrained</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity suffers a defense penalty equal to Potency, and their Movement distance is halved.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Restrain</th>
+                            <td>Spellmark Style</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Sundered -->
+                <table class="skillTable">
+                    <caption id="sundered">Sundered</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity's Defense bonus is reduced by 1 per stack.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Arc</th>
+                            <td>Wisp Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Arc Lance</th>
+                            <td>Arcanist 2-2 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Forceful Motion</th>
+                            <td>Spiritist 2-2 Ability</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Projected Magnification</th>
+                            <td>Luminary 4-4 Ability</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Suppressed -->
+                <table class="skillTable">
+                    <caption id="suppressed">Suppressed</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity is unable to execute actions which benefit from collegiate training modifiers.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Dispel</th>
+                            <td>Enchantment College, Third Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Disrupt</th>
+                            <td>Enchantment College, Second Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Nullification Field</th>
+                            <td>Occlusion College, Third Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Suspended -->
+                <table class="skillTable">
+                    <caption id="suspended">Suspended</caption>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Description</th>
+                            <td>Target entity is encapsulated in a magical stasis and may not take actions unless otherwise specified. Any hostile actions or harmful complications can break their stasis.</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><br>Sources</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Banish</th>
+                            <td>Translocation College, Second Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Stasis</th>
+                            <td>Occlusion College, Second Tier</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>    
+    </div>
+</body>
+</html>

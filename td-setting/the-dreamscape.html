@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<script type="text/javascript" src="/js/menu.js" defer></script>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dreamscape</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<!--
+    This section of the site examines the three dimensions of the Dreamscape: the Oracle, the Dream, and the Reliquary.
+-->
+
+
+<body>
+    <div class="grid">
+        <!-- TopNav Bar Elements -->
+        <div class="topnav">
+            <!-- Links to Other Site Sections -->
+            <span class="topnavLinks">
+                <a href="../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M80-80v-440h80v80h80l119-395v-85h80v80h81v-80h80v80l120 400h80v-80h80v440H520v-200h-80v200H80Zm268-440h264l-24-80H372l-24 80Zm48-160h168l-24-80H420l-24 80ZM160-160h200v-200h240v200h200v-200H660l-24-80H324l-24 80H160v200Zm320-300Z"/>
+                    </svg>
+                    <span class="topnavIconText">Home</span>
+                </a> | 
+                <a href="/td-primer/primer.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6q47 0 91.5 10.5T440-278Zm40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q74 0 126 17t112 52q11 6 16.5 14t5.5 21v418q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-481q15 5 29.5 11t28.5 14q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59Zm140-240v-440l120-40v440l-120 40Zm-340-99Z"/>
+                    </svg>
+                    <span class="topnavIconText">Primer</span>
+                </a> | 
+                <a href="/td-game/gameland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M838-393q5-23 0-46t-15-45q-17 16-30 35.5T775-406q-5 23 .5 45.5T790-316q17-16 30-35t18-42ZM207-626q19 19 43.5 25t47.5-2l-19-19q-18-18-43-24.5t-48 1.5l19 19Zm73-180-79 78q36-3 71.5 9t63.5 40l19 19q8-23 3-48t-25-44l-53-54ZM823-80 357-544q-49 30-107 23.5T150-569L40-680l240-239 110 110q43 43 48.5 101T414-601l289 289q-8-26-10-54t3-56q6-30 20.5-56t34-48.5q19.5-22.5 44.5-41t52-32.5q39 48 60 105t9 117q-11 51-42.5 91T797-218l82 82-56 56ZM310-650Zm334 166-56-57 212-212v-47h-47L541-588l-57-56 236-236h160v160L644-484ZM142-92l-50-50q-12-12-12-28t12-28l116-117-88-88 28-28q23-23 57-23t57 23l4 5 48-48 57 56-48 48 47 47 48-48 56 57-48 48 5 4q23 23 23 57t-23 57l-28 28-88-88L198-92q-12 12-28 12t-28-12Z"/>
+                    </svg>
+                    <span class="topnavIconText">Game</span>
+                </a> | 
+                <a href="/td-setting/dreamland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M600-640 480-760l120-120 120 120-120 120Zm200 120-80-80 80-80 80 80-80 80ZM483-80q-84 0-157.5-32t-128-86.5Q143-253 111-326.5T79-484q0-146 93-257.5T409-880q-18 99 11 193.5T520-521q71 71 165.5 100T879-410q-26 144-138 237T483-80Zm0-80q88 0 163-44t118-121q-86-8-163-43.5T463-465q-61-61-97-138t-43-163q-77 43-120.5 118.5T159-484q0 135 94.5 229.5T483-160Zm-20-305Z"/>
+                    </svg>
+                    <span class="topnavIconText">Setting</span>
+                </a>
+            </span>
+            
+            <!-- Section Title -->
+            <span class="topnavTitle">The Dreamscape</span>
+        </div>
+
+
+
+        <!-- Table of Contents Area-->
+        <div class="sidenav">
+            <!-- Intradocument Directory -->
+
+            <!-- Button to toggle sidenav display on small screens -->
+            <button class="sidenavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <!-- Links to topics within localContent -->
+            <ul class="sidenavLinks">
+                <li class="sidenavHead">Table of Contents</li>
+
+                <!-- The Oracle -->
+                <li class="dropdownContainer">
+                    <a href="#the_oracle" class="dropdownToggle">The 
+                        <span class="nowrapSpan">Oracle
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#shoken">Sho'ken</a></li>
+                    </ul>
+                </li>
+                
+
+                <!-- The Dream -->
+                <li class="dropdownContainer">
+                    <a href="#the_dream" class="dropdownToggle">The 
+                        <span class="nowrapSpan">Dream
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#solitary_path">The Solitary Path</a></li>
+                        <li><a href="#thymora">The Thymora System</a></li>
+                        <li><a href="#zjen_meng">Zjen Meng</a></li>
+                        <li><a href="#keshal">Keshal</a></li>
+                        <li><a href="#prism_station">Prism Station</a></li>
+                        <li><a href="#katahven">The Katahven System</a></li>
+                        <li><a href="#selyn_toz">Selyn'toz</a></li>
+                        <li><a href="#starry_veil">The Starry Veil</a></li>
+                        <li><a href="#vollok">The Vollok System</a></li>
+                        <li><a href="#antaris">Antaris</a></li>
+                        <li><a href="#elsara">The Elsara System</a></li>
+                        <li><a href="#veilhem">Veilhem</a></li>
+                        <li><a href="#ancients_table">The Ancient's Table</a></li>
+                        <li><a href="#ars_ora">The Ars'ora System</a></li>
+                        <li><a href="#ringrealm">Ringrealm</a></li>
+                        <li><a href="#outer_planes">The Outer Planes</a></li>
+                        <li><a href="#deep_dream">The Deep Dream</a></li>
+                        <li><a href="#arcturus">The Arcturus System</a></li>
+                        <li><a href="#foundhaven">Foundhaven</a></li>
+                    </ul>
+                </li>
+                
+
+                <!-- The Reliquary -->
+                <li class="dropdownContainer">
+                    <a href="#the_reliquary" class="dropdownToggle">The 
+                        <span class="nowrapSpan">Reliquary
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#dark_star">Dark Star Terminus</a></li>
+                    </ul>
+                </li>        
+            </ul>
+        </div>
+
+
+        <!-- Rightnav Intrasection Navigation -->
+        <div class="rightnav">
+            
+            <!-- Button to toggle rightnav display on small screens -->
+            <button class="rightnavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <ul class="rightnavLinks">
+                <li class="rightnavHead">Codex Links</li>
+                <li><a href="dreamland.html">Codex Base</a></li>
+                <li><a href="the-flow.html">The Flow</a></li>
+                <li><a href="the-dreamscape.html">The Dreamscape</a></li>
+                <li><a href="entities.html">Entities</a></li>
+                <li><a href="arcanotech.html">Arcanotech</a></li>
+                <li><a href="thymora.html">Thymora</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="starsong-calendar.html">The Starsong Calendar</a></li>
+                <li><a href="dramatis-personae.html">Dramatis Personae</a></li>
+            </ul>
+        </div>
+
+        <div class="localContent">
+            <!-- Page Content -->
+            <h2 class="localHead">Dimensions</h2>
+            <p class="localHeadBody">Thymorans have traveled to all dimensions of the Dream and found wonders that pushed the bounds of our collective imagination. Wherever possible, we have left outposts for those who would come after.</p> 
+
+            <div class="gridbox">
+                <h4 class="sectionHead" id="the_oracle">The Oracle</h4>
+
+                <p class="sectionSubHead" id="shoken">Sho'ken</p>
+                <p class="sectionBody">The Oracle Archives are the one known stable area within the Oracle: a complex of truly massive scale, meant to house the breadth of Thymoran knowledge in a location that was uniquely accessible to anyone, from anywhere. Though precious few Realms these days support a working Host -- an artificial Nexus maintained to tether the realm directly to Sho'ken -- those that do reap the benefit of more than a millenia's worth of knowledge available directly via their unitool.</p>
+            </div>
+
+            <div class="gridbox">
+                <h4 class="sectionHead" id="the_dream">The Dream</h4>
+
+                <p class="sectionHead" id="solitary_path">The Solitary Path</p>
+                <p class="sectionBody">Though the size of this sector is rather expansive, it is unique for having an incredible dearth of Heaven's Eye outlets. While many stars have been observed within the Path, not many have been explored, since each system at either end -- Thymora and Katahven -- have many connections to realms outside this ssector.</p>
+
+                <p class="sectionHeadSm" id="thymora">The Thymora System</p>
+                <p class="sectionSubHead" id="zjen_meng">Zjen Meng</p>
+                <p class="sectionBody">The home of dragons, Zjen Meng was the place where Fengara was interred for eons before emerging and hatching her brood. From here, the dragons have sought to chart the course of civilization since before Thymora even existed.</p>
+
+                <p class="sectionSubHead" id="keshal">Keshal</p>
+                <p class="sectionBody">The lone satellite of Zjen Meng is a shattered husk of itself, yet Keshal is held together and rendered habitable by the same thing that rent it asunder: Verin'kar, the Jade Tower. An aurion monolith taller than mountains, it has been sculpted into the capitol of Thymora. Though it was betrayed from within, an Archon once again sits upon the Seat of Dreams and casts her gaze towards Heaven's Eye.</p>
+
+                <p class="sectionSubHead" id="prism_station">Prism Station</p>
+                <p class="sectionBody">A relay station for the Gate Network, Prism Station is populated by dreamers stranded there during the teleportation system's collapse. They have spent much of the last three centuries struggling against the Chorus, who continually abducted their community members for their own experiments. The station was liberated from Chorus control by the Revenant Order and is once again governed by its inhabitants, which now includes a sentient Arbiter VI.</p>
+
+                <p class="sectionHeadSm" id="katahven">The Katahven System</p>
+                <p class="sectionSubHead" id="selyn_toz">Selyn'toz</p>
+                <p class="sectionBody">A realm upon which Thymora ever only held a single arcology in the form of an embassy, Selyn'toz was already inhabited when they discovered it by a mysterious group of dreamers who refer to themselves as the Selyn'ba. Though not much is known about them, their devotion to their mistress, Selyn, is absolute and apparent in every facet of their culture. Their tolerance of Thymorans was only ever cursory at best: they accepted that it was a necessity, since their Heaven's Eye proved a chokepoint for many different avenues of travel, but generally prefer to be left alone. After the Ostracism and the gate network's collapse, the remaining thymorans on Selyn'toz fractured: while some continued to respect the wishes of the native Selyn'ba and kept to themselves in Serai Seraph, others chose to try and claim the realm for themselves and have been struggling against the Selyn'ba ever since.</p>
+
+                <p class="sectionHead" id="starry_veil">The Starry Veil</p>
+                <p class="sectionBody">So named for the nebula which sets its boundaries, the Starry Veil borders the Solitary Path on the Thymora side. Its many inhabitable worlds were found relatively dormant by the first wave of Thymoran explorers, though now they are among the most populous and advanced within the Archonate.</p>
+
+                <p class="sectionHeadSm" id="vollok">The Vollok System</p>
+                <p class="sectionSubHead" id="antaris">Antaris</p>
+                <p class="sectionBody">Antaris was uninhabited by dreamers when it was first discovered, populated instead by various examples of megafauna believed to be a continuation of those that existed in uncharted eras, and its unspoiled natural vistas have led the realm to become something of a spiritual symbol for Thymorans: as a culture so tied to the knowledge and wisdom of their ancestors, a world which looks much the way Mother Kala would remember it is a rare treasure. There are several arcologies seeded around the world, most of which were built with the intent of being places of archaeological study and/or personal cultivation.</p>
+
+                <p class="sectionHeadSm" id="elsara">The Elsara System</p>
+                <p class="sectionSubHead" id="veilhem">Veilhem</p>
+                <p class="sectionBody">Though still counted as within the Starry Veil, Veilhem sits well outside the reach of the Gate network; for most ships, it is a ten day voyage to Antaris and the nearest Heaven's Eye relay. Originally discovered and used as a place for a supply caches and ship repairs by Calaras and Senzo, it has since become a frontier realm for treasure hunters looking for hidden signs of Uncharted Era civilizations and those simply seeking a quiet life alike.</p>
+
+                <p class="sectionHead" id="ancients_table">The Ancient's Table</p>
+                <p class="sectionBody">A remote sector at the bounds of the known Dream, the Ancient's Table derives its name from the many wonders of uncharted time that have been discovered there.</p>
+
+                <p class="sectionHeadSm" id="ars_ora">The Ars'ora System</p>
+                <p class="sectionSubHead" id="ringrealm">Ringrealm</p>
+                <p class="sectionBody">An artificial realm created by the dragon ascendants from Uncharted time to store their monumental wealth, Ringrealm is so named because it forms a perfect ring which completely encircles its star along its plane of orbit. Ringrealm is infamous for being the place where arishaz were first discovered; though it was not the home of the Grey Tide, the fact that it is the place from where they escaped containment has led the dreamers who live here to adopt an attitude of cataloguing and containing the things they find without interacting with them. To those still here, the understanding and maintenance of the ancient safeguards in this space is a sacred charge.</p>
+
+                <p class="sectionSubHead" id="outer_planes">The Outer Planes</p>
+                <p class="sectionBody">Far from any Heaven's Eye outlet lies a magically bound singularity, around which a collection of observation stations have been built. So named for their relatively planar and sprawling construction, the Outer Planes are a collection of continent-sized orbital platforms built to enable long-term self sufficient study of both the singularity itself and the magic that binds it.</p>
+
+                <p class="sectionHead" id="deep_dream">The Deep Dream</p>
+                <p class="sectionBody">The reaches of space unexplored by Thymora are referred to as the Deep Dream. </p>
+
+                <p class="sectionHeadSm" id="arcturus">The Arcturus System</p>
+                <p class="sectionSubHead" id="foundhaven">Foundhaven</p>
+                <p class="sectionBody">A realm in a star system without Heaven's Eye, Foundhaven is presided over by a council of lucid Thymoran defectors who have set themselves up as a deistic pantheon that rules the realm. They are mostly benevolent and magnanimous, barring the few who serve as dramatic antagonists: their elaborate charade serving as a means for keeping the populace distracted and uninterested in looking to the stars beyond.</p>
+            </div>
+
+            <div class="gridbox">
+                <h4 class="sectionHead" id="the_reliquary">The Reliquary</h4>
+
+                <p class="sectionSubHead" id="dark_star">Dark Star Terminus</p>
+                <p class="sectionBody">Though its own volume serves as the prison for its charges, the Dark Star itself is fully encapsulated in a manner akin to a dyson sphere, the interior terrain of which is referred to as the Terminus and serves as the entire expanse of the Reliquary. Though it appears finite, no known maps of its entirety exist except in the vaguest of senses. Even Omnox and Volar, the two ascendants who presume to preside over the dimension, claim not to have full knowledge of its layout, though whether their assertions are genuine is another matter.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

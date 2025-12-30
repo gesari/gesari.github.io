@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<script type="text/javascript" src="/js/menu.js" defer></script>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thymora</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<!--
+    This portion of the site is dedicated to Thymora, the civilization responsible for linking together the known realms of the Dream in this epoch.
+-->
+
+
+<body>
+    <div class="grid">
+        <!-- TopNav Bar Elements -->
+        <div class="topnav">
+            <!-- Links to Other Site Sections -->
+            <span class="topnavLinks">
+                <a href="../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M80-80v-440h80v80h80l119-395v-85h80v80h81v-80h80v80l120 400h80v-80h80v440H520v-200h-80v200H80Zm268-440h264l-24-80H372l-24 80Zm48-160h168l-24-80H420l-24 80ZM160-160h200v-200h240v200h200v-200H660l-24-80H324l-24 80H160v200Zm320-300Z"/>
+                    </svg>
+                    <span class="topnavIconText">Home</span>
+                </a> | 
+                <a href="/td-primer/primer.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6q47 0 91.5 10.5T440-278Zm40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q74 0 126 17t112 52q11 6 16.5 14t5.5 21v418q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-481q15 5 29.5 11t28.5 14q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59Zm140-240v-440l120-40v440l-120 40Zm-340-99Z"/>
+                    </svg>
+                    <span class="topnavIconText">Primer</span>
+                </a> | 
+                <a href="/td-game/gameland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M838-393q5-23 0-46t-15-45q-17 16-30 35.5T775-406q-5 23 .5 45.5T790-316q17-16 30-35t18-42ZM207-626q19 19 43.5 25t47.5-2l-19-19q-18-18-43-24.5t-48 1.5l19 19Zm73-180-79 78q36-3 71.5 9t63.5 40l19 19q8-23 3-48t-25-44l-53-54ZM823-80 357-544q-49 30-107 23.5T150-569L40-680l240-239 110 110q43 43 48.5 101T414-601l289 289q-8-26-10-54t3-56q6-30 20.5-56t34-48.5q19.5-22.5 44.5-41t52-32.5q39 48 60 105t9 117q-11 51-42.5 91T797-218l82 82-56 56ZM310-650Zm334 166-56-57 212-212v-47h-47L541-588l-57-56 236-236h160v160L644-484ZM142-92l-50-50q-12-12-12-28t12-28l116-117-88-88 28-28q23-23 57-23t57 23l4 5 48-48 57 56-48 48 47 47 48-48 56 57-48 48 5 4q23 23 23 57t-23 57l-28 28-88-88L198-92q-12 12-28 12t-28-12Z"/>
+                    </svg>
+                    <span class="topnavIconText">Game</span>
+                </a> | 
+                <a href="/td-setting/dreamland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M600-640 480-760l120-120 120 120-120 120Zm200 120-80-80 80-80 80 80-80 80ZM483-80q-84 0-157.5-32t-128-86.5Q143-253 111-326.5T79-484q0-146 93-257.5T409-880q-18 99 11 193.5T520-521q71 71 165.5 100T879-410q-26 144-138 237T483-80Zm0-80q88 0 163-44t118-121q-86-8-163-43.5T463-465q-61-61-97-138t-43-163q-77 43-120.5 118.5T159-484q0 135 94.5 229.5T483-160Zm-20-305Z"/>
+                    </svg>
+                    <span class="topnavIconText">Setting</span>
+                </a>
+            </span>
+            
+            <!-- Section Title -->
+            <span class="topnavTitle">Thymora</span>
+        </div>
+
+        <!-- Table of Contents Area-->
+        <div class="sidenav">
+            <!-- Intradocument Directory -->
+
+            <!-- Button to toggle sidenav display on small screens -->
+            <button class="sidenavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <!-- Links to topics within localContent -->
+            <ul class="sidenavLinks">
+                <li class="sidenavHead">Table of Contents</li>
+                
+                <!-- The Archonate -->
+                <li class="dropdownContainer">
+                    <a href="#archonate" class="dropdownToggle">The 
+                        <span class="nowrapSpan">Archonate
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#legion">The Legion</a></li>
+                        <li><a href="#arcologies">Arcologies</a></li>
+                        <li><a href="#gate_network">The Gate Network</a></li>                        
+                    </ul>
+                </li>
+
+                <!-- The Harmonic Path -->
+                <li><a href="#harmonic_path">The Harmonic Path</a></li>
+
+                <!-- Organizations -->
+                <li class="dropdownContainer">
+                    <a href="#organizations" class="dropdownToggle"> 
+                        <span class="nowrapSpan">Organizations
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#courts">Courts</a></li>
+                        <li><a href="#departments_ministries">Departments and Ministries</a></li>
+                        <li><a href="#academies">Academies</a></li>
+                        <li><a href="#guilds">Guilds</a></li>
+                        <li><a href="#orders">Orders</a></li>
+                    </ul>
+                </li>
+
+                <!-- Social Structure -->
+                <li class="dropdownContainer">
+                    <a href="#org_standings" class="dropdownToggle">Organizational 
+                        <span class="nowrapSpan">Standings
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#agents">Agents</a></li>
+                        <li><a href="#specialists">Specialists</a></li>
+                        <li><a href="#proxies">Proxies</a></li>
+                        <li><a href="#preceptors">Preceptors</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Rightnav Intrasection Navigation -->
+        <div class="rightnav">
+                        
+            <!-- Button to toggle rightnav display on small screens -->
+            <button class="rightnavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <ul class="rightnavLinks">
+                <li class="rightnavHead">Codex Links</li>
+                <li><a href="dreamland.html">Codex Base</a></li>
+                <li><a href="the-flow.html">The Flow</a></li>
+                <li><a href="the-dreamscape.html">The Dreamscape</a></li>
+                <li><a href="entities.html">Entities</a></li>
+                <li><a href="arcanotech.html">Arcanotech</a></li>
+                <li><a href="thymora.html">Thymora</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="starsong-calendar.html">The Starsong Calendar</a></li>
+                <li><a href="dramatis-personae.html">Dramatis Personae</a></li>
+            </ul>
+        </div>
+
+        <div class="localContent">
+            <!-- Page Content -->
+            <h2 class="localHead">Thymora</h2>
+            <p class="localHeadBody">Thymora is a federation of courts across many realms and star systems of the Dreamscape, promoting secure and equitable relations among its members. Thanks to a permissive democratic structure, robust trade and transit networks, and a stable central authority, it has met with remarkable success. As the sole civilization capable of surviving and defeating the Grey Tide, Thymorans proved their martial acumen many times over. Even so, the Archonate has refrained from creating long-term enemies via aggression, affording them a respectable reputation even among those courts who retain their sovereignty. From planetary realms, to space stations maintaining stable paths through wormholes, realms manufactured wholecloth by unknown progenitors, or orbital platforms surveying mysterious interstellar phenomena, there are few places among the known Dream that have not been charted or protected by Thymora. </p>
+            
+            <div class="gridbox">
+                <h4 class="sectionHead" id="archonate">The Archonate</h4>
+                <p class="sectionBody">Referred to as the Somnial Court within the structure of Thymora itself, the Archonate is the formal term given to the central Court of Thymora. It is headed either by the Archon or, if an heir has been chosen, the Mandati. It is unique among the Courts of Thymora in many ways, all to the purpose of engineering a centralized authority that is representative of the entire Legion.</p>
+                <p class="sectionBody">Unlike other Courts, whose Councils are elected by the body's already-elected proxies and preceptors, the Archon's court allows each realm of constituents to send councilors of their own choosing as part of their delegation to the Jade Tower. Also, while not a strict requirement, the Chancellor of the Somnial Court has always been a dragon as a token of respect.</p>
+
+                <p class="sectionHeadSm" id="legion">The Legion</p>
+                <p class="sectionBody">All Thymoran citizens are considered members of the Legion, regardless of their current standing with any individual Court, Guild, or Order. Members of the Legion are accorded equitable treatment no matter where they travel within the Archonate, including equal access to all public services (e.g. food, shelter, education).</p>
+
+                <p class="sectionHeadSm" id="arcologies">Arcologies</p>
+                <p class="sectionBody">Dreamer settlements and cities are often relatively contained and self-sufficient, generally residing within a single massive structure designed to emerge seamlessly from the surrounding environment: an arcology. Blending local ecology seamlessly into traditional cityscapes, arcologies manifest in various shapes and sizes to create a single structure capable of housing all its residents in a relatively small footprint. This ensures that dreamers are all in close enough proximity to each other to ensure maximum community support for individuals and that the surrounding ecosystem remains intact without the threat of encroaching urban sprawl.</p>
+
+                <p class="sectionHeadSm" id="gate_network">The Gate Network</p>
+                <p class="sectionBody">Built around the phenomena of Heaven's Eyes -- wormholes connecting disparate star systems -- the Thymoran Gate Network is a series of interconnected teleporters which grants near instant access to any place connected to it. The Network's central hub is within the Jade Tower itself, supported by Relay Stations at each outlet of Heaven's Eye through which it passes. Though many of the relay stations are currently inoperable, the infrastructure with which to recreate the interstellar roads of the Dream still exist in most systems where the Network once operated.</p>
+
+                
+            </div> 
+
+            <div class="gridbox">
+                <h4 class="sectionHead" id="harmonic_path">The Harmonic Path</h4>
+
+                <!-- Harmonic Scales, Verse 1-->
+                <p class="exampleTextMid">Lucidity reveals the secrets of the azonai,</p>
+                <p class="exampleTextMid">that fundament from which all arises,</p>
+                <p class="exampleTextMid">which leads the Awakened to a vision of unity</p>
+                <p class="exampleTextMid">and necessitates harmony.</p>
+                <p class="exampleTextMid">This is the path.</p>
+                <p class="exampleText"> - Harmonic Scales, verse 1</p>
+
+                <p class="sectionBody">This Thymoran philosophy was first laid out by the dragon sage, Oroxys, shortly after proving the existence of a soul and its connection to the azonai: the ultimate source of all. It promotes the use of mindfulness to see things as they truly are -- varying manifestations of the same essential source -- in order to find the best way to navigate life's challenges. It is a philosophical framework that asserts all things within the Dream arise from the same source, and that this truth should awaken in others a kinship with all other facets of the Dream. The philosophy encourages entities to live in harmony with the Dream around them, stressing adherence to the three virtues: compassion, consideration, and humility. Spiritual rather than religious, the Harmonic Path was also meant to counter Fengara's rising influence as a being worthy of worship and simply reframe her, and everything else, as varied reflections of the same essential thing. </p>
+                <p class="sectionBody">To say it was effective would be an understatement: the Harmonic Path has assimilated into every culture in which it has come into contact. Though it countered Fengara's aspirations in Thymora, it has in other places admirably coexisted with other religions and objects of devotion. Oroxys' original treatise, Harmonic Scales, is the most prolific text ever published, and the most often sought within Sho'ken's archives.</p>
+
+                <!-- Harmonic Scales, verse 8 -->
+                <p class="exampleTextMid">Live in harmony with the current of the Flow:</p>
+                <p class="exampleTextMid">nest your arcologies within the realm,</p>
+                <p class="exampleTextMid">keep your mind open,</p>
+                <p class="exampleTextMid">be kind in giving,</p>
+                <p class="exampleTextMid">be sincere in speaking,</p>
+                <p class="exampleTextMid">be just in guiding,</p>
+                <p class="exampleTextMid">be diligent in working,</p>
+                <p class="exampleText">when acting, know that context is everything.</p>
+                <p class="exampleTextMid">One who lives in accordance with the Path</p>
+                <p class="exampleTextMid">moves in harmony with the Dream,</p>
+                <p class="exampleTextMid">ever confident in how to proceed.</p>
+                <p class="exampleText"> - Harmonic Scales, verse 8</p>
+
+
+                <p class="sectionBody">It was adapted by Zohana into a political philosophy, which Zanele effectively implemented during her tenure as Executor of Hollow Stone. Buoyed by their example, Verin and Azyra used it to serve as the foundation for Thymora, which was not meant to govern individual courts directly but rather to promote a harmonious framework within which all could interact for mutual benefit.</p>
+                <p class="sectionBody">When asked why the Somnial Court would not govern the disparate courts of Thymora directly, Verin cited the wisdom of Oroxys and others as offered by the Harmonic Path: rules of conduct and systems of justice could never fully take the place of ideas such as kindness or virtue, these things must be realized rather than thrust upon a mind. The legal code courts were required to adopt were relatively lightweight, and primarily concerned membership within the Legion and commercial regulation; beyond that, the Legion of each Court is capable of determining its own need for rules and justice. Thymora's goal was not to prescribe these things, but rather to lead by example that they become unnecessary.</p>
+            </div>
+
+            <div class="gridbox">
+                <h4 class="sectionHead" id="organizations">Organizations</h4>
+                <p class="sectionBody">There are many different organizations within Thymora, but they generally fall into one of three categories: Courts, Guilds, and Orders. </p>
+
+                <!-- Courts -->
+                <p class="sectionHead" id="courts">Courts</p>
+                <p class="sectionBody">Courts are the basic geopolitical unit of the Dreamscape. They are responsible both for administering to all dreamers within their domain and ensuring harmony is promoted between the local dreamers and the surrounding environments. They are generally responsible for, and administer from, the arcologies which house and provide for the self-sufficiency of their communities.</p>
+
+                <p class="sectionHead" id="departments_ministries">Departments and Ministries</p>
+                <p class="sectionBody">The Courts of the Dream generally adhere to the template of three departments and six ministries, but the bureaus that operate within each of them are specifically tailored to suit the unique situation of the local community.</p>
+
+                <p class="sectionHeadSm" id="three_departments">The Three Departments</p>
+                <p class="sectionBody">The Legionary Council, an elected body responsible for drafting laws.</p>
+                <p class="sectionBody">The Chancellery, responsible for the Court's archival apparatus and advising the other branches based on historical and present circumstances.</p>
+                <p class="sectionBody">Court Affairs, which oversees the six ministries responsible for enacting the laws set forth by the Legionary Council, and administering to its populace, arcology, and greater geographic region.</p>
+
+                <p class="sectionHeadSm" id="six_ministries">The Six Ministries</p>
+                <p class="sectionBody">The Ministry of Legions cares for the local populace, seeing to their needs and educational training.</p>
+                <p class="sectionBody">The Ministry of Archives manages budgetary, commercial, and material concerns.</p>
+                <p class="sectionBody">The Ministry of Rites interfaces with all local businesses and organizations that operate within the Court's bounds, such as Guilds or Orders with local chapters, the Censorate, or local freelancers.</p>
+                <p class="sectionBody">The Ministry of Wards acts as a defense force that ensures the safety of the populace.</p>
+                <p class="sectionBody">The Ministry of Harmony administers the judicial and rehabilitation systems.</p>
+                <p class="sectionBody">The Ministry of Works maintains the living arcologies and all other parts of civilian infrastructure.</p>
+
+                <p class="sectionHeadSm" id="academies">Academies</p>
+                <p class="sectionBody">Education is considered compulsory by the Legion and as such it is up to the local Courts to administer it. This is generally managed by an Academy sponsored by the Ministry of Legions. Most every Academy is comprised of ten institutions: nine Colleges devoted to the nine aspects of azaian magic, and a generalist School of Style.</p>
+                <p class="sectionBody">Junior students are first admitted to the School of Style, where they develop the fundamentals of wielding their foci and manifesting spell architectures. Once they have sufficiently advanced, they are allowed to test into one of the nine Colleges, where they develop a specialization as part of their studies. Specializations have ten levels of advancement, which are often used as minimum requirements to be nominated for positions within organizational structures. Progression through the ten levels is a lifelong pursuit, though most rarely progress beyond the third.</p>
+                <p class="sectionBody">Official progression from the School to one of the Colleges, and certification of Specialization enhancement, is managed by an Academy's Examination Board: a collection of faculty members associated with each College that evaluate a candidate's worthiness. While the examinations associated with the graduation from the School of Style and the achievement of of a Specialization's first level are the two most formal, all examinations are crucial for one's standing in Thymoran society: every Court, Guild, and Order references the Legion's academic records when evaluating candidates for admittance and advancement.</p>
+            
+                <!-- Guilds -->
+                <p class="sectionHeadSm" id="guilds">Guilds</p>
+                <p class="sectionBody">While Courts can see to many needs, they do not account for everything, nor are they meant to.  For all other aspects of social culture, there are Guilds. Whether they represent mercantile interests, crafters, artistic collectives, academic societies, troupes of performers, explorers, or anything else, Guilds are established organizations that unite people towards a common cause that is not necessarily local. Most Guilds operate among several Courts, pooling the resources and efforts of dreamers across entire realms and sometimes even worlds beyond their own towards some end of symbiotic advancement and achievement.</p>
+
+                <p class="sectionSubHead" id="censorate">The Arcanosmiths</p>
+                <p class="sectionBody">Popularized by the advent of arcanomatons, Arcanosmiths delve into the mysteries of the entire field of arcanetics. While the topic of sentient beings created from inanimate objects is surely their most sensational development, the advent of personal enhancements such as sigils and prosthetic limbs are considered achievements of the highest merit by those whose lives have been restored by such supplements.</p>
+
+                <p class="sectionSubHead" id="astral_navigators">The Astral Navigators</p>
+                <p class="sectionBody">Thymora's reach has been only partially attributed to its virtuous rule and strong central authority: without travelers to map the stars and establish relationships and trade between realms, where else would they have gone? While expansion is not an espoused virtue of the Somnial Court, the accumulation of knowledge is, especially that which concerns the state of the Dream itself. </p>
+
+                <p class="sectionSubHead" id="aurion_sculptors">The Aurion Sculptors</p>
+                <p class="sectionBody">Perhaps the most valuable substance in all the Dream, the cultivation, harvest, and distribution of aurion is a highly regulated trade. The Guild of Sculptors manages these process on behalf of the Legion as an impartial conductor of businesses between Courts, and also instructs dreamers in techniques for its manipulation and enchantment. </p>
+
+                <p class="sectionSubHead" id="silver_sigil">The Silver Sigil</p>
+                <p class="sectionBody">While aurion cannot be exactly reproduced via transmutation, the resultant onai is an adequate facsimile, and far more accessible. Its manipulation and enchantment follows similar physical rules as aurion, but its potency is not always consistent, and thus very dependent on the skill of the transmuter creating it. All phenomena may be converted into an onaian counterpart: an artform perfected by the Sigil which has enabled the widespread proliferation of enchanted talismans and magical technology throughout all social strata.</p>
+            
+                <!-- Orders -->
+                <p class="sectionHeadSm" id="orders">Orders</p>
+                <p class="sectionBody">Focused as they are on the wonders of everyday life, Thymorans are not particularly religious. Yet for the things that matter they have a strong sense of the sacred, and of devotion. Orders are devoted to sacred duties: disciples of the Archon, defenders of the Legion, facilitators of balance between dimensions, and more.</p>
+            
+                <p class="sectionSubHead" id="censorate">The Censorate</p>
+                <p class="sectionBody">Of all the Orders recognized by the Somnial Court, none are so ubiquitous or beloved as the Censorate. Operating outside the normal jurisdiction of the Courts in which they operate, Censors are uniquely empowered to audit a Court's activity in order to prevent the spread of corruption and ensure the safety of the Legion. Generally portrayed in a very positive light, Censors are viewed as guardians of the people and the custodians of the meritocracy.</p>
+            
+                <p class="sectionSubHead" id="renewal_guard">The Renewal Guard</p>
+                <p class="sectionBody">An ancient group of Celebrants left in subterranean stasis installations, they were meant to emerge with the conclusion of the Sentinel's duties and assist Kala in the process of Renewal. They remained sequestered for millenia after Kala's emergence, however, at the behest of their leader, Bronokh: a betrayer who sought ultimate power for himself at the expense of his people. Recently, however, Almoran and his Revenant companions were able to uncover Bronokh's machinations and restore the Guard to its original purpose: guardianship and enforcement of a Pact between ascendants from all three dimensions of the Dreamscape to promote harmony and balance and prevent the return of Nightmare.</p>
+            
+                <p class="sectionSubHead" id="revenant_order">The Revenant Order</p>
+                <p class="sectionBody">Originally founded by the Archon Jian in the years before becoming the Mandati, the Revenants are an order of dreamers who have achieved a means of transmitting their knowledge and memories between incarnations. Since her ascension, the Revenant Order has become the arm of the Archon: agents capable of speaking with her voice and carrying out her will. Their fame has only increased since the Ostracism, especially amongst the populace of Keshal and Zjen Meng, many of whom were liberated by their direct efforts.</p>
+            
+                <p class="sectionSubHead" id="obsidian_conclave">The Obsidian Conclave</p>
+                <p class="sectionBody">Once remnants of Fengara's original dreamer worshippers from before the Unification, the Obsidian Conclave lost faith in the Broodmother after her betrayal of the Archon Kuang and subsequent disappearance from Zjen Meng. In her absence, her archives were tabulated by her followers, who eventually discovered the existence of Arselion, whose siphoned essence had for millenia served as the basis of her enhanced potency. This truth led them to abandon Fengara's teaching and seek freedom for Arselion, who has again refocused their efforts towards custodianship of both Bastion and Kalen'toz as sites of cultural heritage for all Thymorans.</p>
+            </div>
+
+            <div class="gridbox">
+                <h4 class="sectionHead" id="org_standings">Organizational Standings</h4>
+                <p class="sectionBody">While the Harmonic Path eschews the establishment of disparate social claseses within the Legion, hierarchies still have their places within the structure of Thymoran organizations. Though the specific needs of individiual Courts and other organizations necessitate adaptation, members of Thymoran organizations will always fall into one of two positions: electors, and electeds. Electors make up, by far, the body of any organization as the rank and file. Leaders in any capacity fall into the Elected category, so named because only those respected by their peers may be chosen from among them to serve. Regardless of their position, no rank within an organization qualifies an individual for a higher standing within the Legion, though Electors within many organizations will vote to provide those they elect with additional perks as a sign of appreciation as a show of thanks for agreeing to take on the additional responsibilities inherent within their role.</p>
+
+                <p class="sectionHeadSm" id="agents">Agents</p>
+                <p class="sectionBody">Generalists in an organizational structure would fall under the category of an Agent: most Thymorans fall into this category. The generalist role is the first step any organizational member occupies as they become acquainted with their responsibilities and the organization's overall function, usually the last stop for aged dreamers who seek less responsibility to the group but still maintain their presence, and it is also not uncommon for most dreamers to remain in this position for the flexibility it affords them in the rest of their lives.</p>
+
+                <p class="sectionHeadSm" id="specialists">Specialists</p>
+                <p class="sectionBody">Natural talent is given little credence in Thymora. It is believed that with proper training and dedication, anyone may learn any skill available to them, and though it is known that not everyone cares for such rigorous practice, those who do are actively encouraged to do so. Most PCs fall into this category, or will as their studies advance.</p>
+
+                <p class="sectionHeadSm" id="proxies">Proxies</p>
+                <p class="sectionBody">Organizations generally have multiple specialist groups. For instance, the Chancellery's Oracle Bureau oversees the acquisition, recording, and preservation of all recorded knowledge, and so they have specialists to match. Watchers observe and record events as they happen, Transcribers edit the Watchers' reports into a format suitable for preservation in the archives, Cataloguers take the finished media of the Transcribers and classify it accordingly for storage within the archives, and Archivists maintain the body of knowledge itself as well as assisting others with accessing it. Each of these specialist fields make up a vital part of the entire Bureau, and from each field a single specialist is chosen by their peers to act as a Proxy to guide their collective efforts and represent their point of view in decision-making processes. </p>
+
+                <p class="sectionHeadSm" id="preceptors">Preceptors</p>
+                <p class="sectionBody">Together with the various proxies, Preceptors form the head of a council that make the decisions governing the organization. Some Preceptors are appointed from without, some are elevated from within the ranks of the organization, but all must be ratified by those they would lead. Though Preceptors may often have the final authority on any decision made within the group, they are always viewed at most as first among equals.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<script type="text/javascript" src="/js/menu.js" defer></script>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Companions - Thymoran Dreams Codex</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+
+<body>
+    <div class="grid">
+        <!-- TopNav Bar Elements -->
+        <div class="topnav">
+            <!-- Links to Other Site Sections -->
+            <span class="topnavLinks">
+                <a href="../index.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M80-80v-440h80v80h80l119-395v-85h80v80h81v-80h80v80l120 400h80v-80h80v440H520v-200h-80v200H80Zm268-440h264l-24-80H372l-24 80Zm48-160h168l-24-80H420l-24 80ZM160-160h200v-200h240v200h200v-200H660l-24-80H324l-24 80H160v200Zm320-300Z"/>
+                    </svg>
+                    <span class="topnavIconText">Home</span>
+                </a> | 
+                <a href="/td-primer/primer.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M440-278v-394q-41-24-87-36t-93-12q-36 0-71.5 7T120-692v396q35-12 69.5-18t70.5-6q47 0 91.5 10.5T440-278Zm40 118q-48-38-104-59t-116-21q-42 0-82.5 11T100-198q-21 11-40.5-1T40-234v-482q0-11 5.5-21T62-752q46-24 96-36t102-12q74 0 126 17t112 52q11 6 16.5 14t5.5 21v418q44-21 88.5-31.5T700-320q36 0 70.5 6t69.5 18v-481q15 5 29.5 11t28.5 14q11 5 16.5 15t5.5 21v482q0 23-19.5 35t-40.5 1q-37-20-77.5-31T700-240q-60 0-116 21t-104 59Zm140-240v-440l120-40v440l-120 40Zm-340-99Z"/>
+                    </svg>
+                    <span class="topnavIconText">Primer</span>
+                </a> | 
+                <a href="/td-game/gameland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M838-393q5-23 0-46t-15-45q-17 16-30 35.5T775-406q-5 23 .5 45.5T790-316q17-16 30-35t18-42ZM207-626q19 19 43.5 25t47.5-2l-19-19q-18-18-43-24.5t-48 1.5l19 19Zm73-180-79 78q36-3 71.5 9t63.5 40l19 19q8-23 3-48t-25-44l-53-54ZM823-80 357-544q-49 30-107 23.5T150-569L40-680l240-239 110 110q43 43 48.5 101T414-601l289 289q-8-26-10-54t3-56q6-30 20.5-56t34-48.5q19.5-22.5 44.5-41t52-32.5q39 48 60 105t9 117q-11 51-42.5 91T797-218l82 82-56 56ZM310-650Zm334 166-56-57 212-212v-47h-47L541-588l-57-56 236-236h160v160L644-484ZM142-92l-50-50q-12-12-12-28t12-28l116-117-88-88 28-28q23-23 57-23t57 23l4 5 48-48 57 56-48 48 47 47 48-48 56 57-48 48 5 4q23 23 23 57t-23 57l-28 28-88-88L198-92q-12 12-28 12t-28-12Z"/>
+                    </svg>
+                    <span class="topnavIconText">Game</span>
+                </a> | 
+                <a href="/td-setting/dreamland.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="topnavIcon">
+                        <path d="M600-640 480-760l120-120 120 120-120 120Zm200 120-80-80 80-80 80 80-80 80ZM483-80q-84 0-157.5-32t-128-86.5Q143-253 111-326.5T79-484q0-146 93-257.5T409-880q-18 99 11 193.5T520-521q71 71 165.5 100T879-410q-26 144-138 237T483-80Zm0-80q88 0 163-44t118-121q-86-8-163-43.5T463-465q-61-61-97-138t-43-163q-77 43-120.5 118.5T159-484q0 135 94.5 229.5T483-160Zm-20-305Z"/>
+                    </svg>
+                    <span class="topnavIconText">Setting</span>
+                </a>
+            </span>
+
+            <!-- Section Title -->
+            <span class="topnavTitle">Thymoran Dreams Codex</span>
+        </div>
+
+
+
+        <!-- Table of Contents Area-->
+        <div class="sidenav">
+            <!-- Intradocument Directory -->
+
+            <!-- Button to toggle sidenav display on small screens -->
+            <button class="sidenavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <!-- Links to topics within localContent -->
+            <ul class="sidenavLinks">
+                <li class="sidenavHead">Table of Contents</li>
+                <!-- Arcanomaton -->
+                <li><a href="#arcanomaton">Arcanomaton</a></li>
+
+                <!-- Avatar -->
+                <li><a href="#avatar">Avatar</a></li>
+
+                <!-- Arcanist Loft Pad -->
+                <li><a href="#loft_pad">Loft Pad</a></li>
+
+                <!-- Operative 3-2 Turret -->
+                <li><a href="#operative_turret">Operative Turret</a></li>
+
+                <!-- Spirit -->
+                <li><a href="#spirit">Spirit</a></li>
+
+                <!-- Wisp Construct -->
+                <li><a href="#wisp_construct">Wisp Construct</a></li>
+
+                <!-- Companion Enhancements -->
+                <li class="dropdownContainer">
+                    <a href="#companion_enhancements" class="dropdownToggle">Companion 
+                        <span class="nowrapSpan">Enhancements
+                            <svg xmlns="http://www.w3.org/2000/svg" height="1.5rem" viewBox="0 -960 960 960" width="1.5rem" fill="currentcolor" class="dropdownIcon">
+                                <path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/>
+                            </svg>
+                        </span>
+                    </a>
+                    <ul class="dropdownMenu">
+                        <li><a href="#imbued_constructs">Imbued Constructs</a></li>
+                        <li><a href="#invested_spirits">Invested Spirits</a></li>
+                        <li><a href="#simulacra">Simulacra</a></li>
+                    </ul>
+                </li>
+                
+            </ul>
+        </div>
+
+        <!-- Rightnav Intrasection Navigation -->
+        <div class="rightnav">
+
+            <!-- Button to toggle rightnav display on small screens -->
+            <button class="rightnavToggle">
+                <svg xmlns="http://www.w3.org/2000/svg" height="2.3rem" viewBox="0 -960 960 960" width="2.3rem" fill="currentcolor">
+                    <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/>
+                </svg>
+            </button>
+            
+            <!-- Intrasection Directory -->
+            <ul class="rightnavLinks">
+                <li class="rightnavHead">Codex Links</li>
+                <li><a href="gameland.html">Codex Base</a></li>
+                <li><a href="character-generator.html">Character Generator</a></li>
+                <li><a href="degrees-of-success.html">Degrees of Success</a></li>
+                <li><a href="actions.html">Actions</a></li>
+                <li><a href="status-effects.html">Status Effects</a></li>
+                <li><a href="exploration.html">Exploration</a></li>
+                <li><a href="dreamers.html">Dreamers</a></li>
+                <li><a href="statistics.html">Statistics</a></li>
+                <li><a href="style.html">Style</a></li>
+                <li><a href="attributes.html">Attributes</a></li>
+                <li><a href="items.html">Items</a></li>
+                <li><a href="azaian-magic.html">Azaian Magic</a></li>
+                <li><a href="spell-architecture-catalog.html">Spell Architecture Catalog</a></li>
+                <li><a href="specializations.html">Specializations</a></li>
+                <li><a href="companions.html">Companions</a></li>
+            </ul>
+        </div>
+
+        <div class="localContent">
+            <h2 class="localHead">Companions</h2>
+            <p class="localHeadBody">Companion NPCs are entities that accompany dreamers and act in concert with them. This includes an Animist's Avatar, an Operative's Turrets, and any constructs and spirits summoned via learned collegiate architectures.</p>
+
+            <!-- Arcanomaton -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="arcanomaton">Arcanomaton</h4>
+                <table class="skillTable">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Vitality</th>
+                            <td>15</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Shield</th>
+                            <td>25</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Movement</th>
+                            <td>5 units</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potency</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ability Range</th>
+                            <td>15 units</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Action Economy</th>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cognition</th>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Force</th>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Insight</th>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Available Actions</th>
+                            <td>Boost, Counter, Interaction, Movement, Recharge, Skills, Stabilize</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Skills -->
+                <div class="exampleText">
+                    <!-- Pressure -->
+                    <table class="skillTable">
+                        <caption id="arcanomaton_pressure">Pressure</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Arcanomaton Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Arcanomaton attacks a single entity within range in an attempt to overwhelm them with force.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>This ability gains a +2 bonus to Potency, and may afflict the target with Status Effect: Off-Balance.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Lens Cannon -->
+                    <table class="skillTable">
+                        <caption id="arcanomaton_lens_cannon">Lens Cannon</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Arcanomaton Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Arcanomaton manifests an azonian lens and passes a concentrated burst of azai through it, magnifying the blast. The effect cascades outwards, 1 unit wide and 7 units long in any direction elected by the Arcanomaton from the lens' point of origin, which may be placed anywhere within range.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>Afflict target with Status Effect: Assailed.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Avatar -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="avatar">Avatar</h4>
+                <p class="sectionBody">Like the Spiritist themself, their Avatar is highly customizable. Each Avatar has its own unique Style, chosen from the list of available Dreamers; however, since an Avatar does not wield a focus of their own, if they choose Farseer Style, the Projected Focus passive instead allows the Avatar to function as the point of origin of their Spiritist's actions and vice versa. Their stats are also selected similarly to the Spiritist's, with a variance in the amount of points and the stats available: they receive 3 points to allocate at level 1, and an additional 1 point every level thereafter. These points may be invested into any of the Primary stats as with normal dreamers, but since Avatars do not have the ability to create spell architecture like a dreamer, they do not have access to Secondary stats or Collegiate Training related to azaian magic.</p>
+
+                <table class="skillTable">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Vitality</th>
+                            <td>10 + (2 * Spiritist Level)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Shield</th>
+                            <td>6 + Spiritist Level</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Movement</th>
+                            <td>Equal to Spiritist maximum</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potency</th>
+                            <td>Style Determinant</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ability Range</th>
+                            <td>Base equal to Spiritist</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Action Economy</th>
+                            <td>Base 3, shared with Spiritist</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cognition</th>
+                            <td>Determined via Point-Buy</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Force</th>
+                            <td>Determined via Point-Buy</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Insight</th>
+                            <td>Determined via Point-Buy</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Available Actions</th>
+                            <td>Boost, Counter, Interaction, Movement, Recharge, Skills</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Skills -->
+                <div class="exampleText">
+                    <!-- Exposure -->
+                    <table class="skillTable">
+                        <caption id="avatar_exposure">Exposure</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row"> Standard Action | Avatar Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th rowspan="2" scope="row">Description</th>
+                                <td>The Avatar lashes out at a target, attempting to create an opening in its defenses.</td>
+                            </tr>
+                            <tr>
+                                <td>All Avatars have access to Exposure ability regardless of customization.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>This ability gains a +2 bonus to Potency, and may afflict the target with Status Effect: Flaring.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Arcanist Loft Pad -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="loft_pad">Loft Pad</h4>
+                <table class="skillTable">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Vitality</th>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Shield</th>
+                            <td>10 + (2 * Arcanist Level)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Movement</th>
+                            <td>Equal to Arcanist's Movement</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potency</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Action Economy</th>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cognition</th>
+                            <td>5 + Arcanist Spell Tier</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Force</th>
+                            <td>0</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Insight</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Available Actions</th>
+                            <td>3 + Arcanist Spell Tier</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">Loft Pads can only be damaged or targeted directly if not being ridden and/or their rider is Unconscious.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Operative 3-2 Turret -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="operative_turret">Operative Turret</h4>
+                <table class="skillTable">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Vitality</th>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Shield</th>
+                            <td>10 + (2 * Operative Level)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Movement</th>
+                            <td>3 units (Mobile) | 0 units (Stationary)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potency</th>
+                            <td>4 (Mobile) | 6 (Stationary)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ability Range</th>
+                            <td>Base equal to Operative</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Action Economy</th>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Recovery</th>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Attack</th>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Defense</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Available Actions</th>
+                            <td>Counter, Interaction, Movement, Recharge, Skills</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Skills -->
+                <div class="exampleText">
+                    <!-- Beam Cannon -->
+                    <table class="skillTable">
+                        <caption id="turret_beam_cannon">Beam Cannon</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Turret Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Turret fires a beam 1 unit wide and 3 units long, damaging everything in its path.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>Embed target with a number of Shards equal to Potency.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Concussive Burst -->
+                    <table class="skillTable">
+                        <caption id="turret_concussive_burst">Concussive Burst</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Turret Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Turret emits a burst of energy at a single target within range.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>This ability gains a +2 bonus to Potency, and may move the target up to a number of units equal to damage dealt.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Shield Battery -->
+                    <table class="skillTable">
+                        <caption id="turret_shield_battery">Shield Battery</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Turret Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Recovery</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Turret executes a Recharge ability which may target itself or any other entity within 2 units.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Shield restored equal to half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Shield restored equal to full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>This ability gains a +2 bonus to Potency.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Mobility -->
+                    <table class="skillTable">
+                        <caption id="turret_mobility">Mobility</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Turret Ability</td>
+                            </tr>
+                            <tr>
+                                <th rowspan="2" scope="row">Description</th>
+                                <td>If the Turret is Mobile, it may execute this action to either move or install itself on an open surface. Installing itself upon an open surface instantiates azonian bonds which adhere it to the chosen location, rendering it Stationary.</td>
+                            </tr>
+                            <tr>
+                                <td>While Stationary, the Turret may continue operating outside of the Operative's Swarm, and its base Potency increases to 6.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Spirit -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="spirit">Spirit</h4>
+                <table class="skillTable">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Vitality</th>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Shield</th>
+                            <td>24</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Movement</th>
+                            <td>5 units</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potency</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ability Range</th>
+                            <td>10 units</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Action Economy</th>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Cognition</th>
+                            <td>7</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Force</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Insight</th>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Available Actions</th>
+                            <td>Boost, Counter, Free-Cast, Interaction, Movement, Recharge, Stabilize</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Skills -->
+                <div class="exampleText">
+                    <!-- Lash -->
+                    <table class="skillTable">
+                        <caption id="spirit_lash">Lash</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Spirit Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Spirit rends an entity's astral body, hampering their ability to conduct azai.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>This ability gains a +2 bonus to Potency, and may afflict the target with Status Effect: Addled.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Veil -->
+                    <table class="skillTable">
+                        <caption id="spirit_veil">Veil</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Spirit Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Spirit weaves a veil of azai within 2 units of a chosen point in range, creating shadows which cling to nearby entities.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>Afflict target with Status Effect: Obscured.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Wisp Construct -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="wisp_construct">Wisp Construct</h4>
+                <table class="skillTable">
+                    <tbody>
+                        <tr>
+                            <th scope="row">Vitality</th>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Shield</th>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Movement</th>
+                            <td>7 units</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Potency</th>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Ability Range</th>
+                            <td>10 units</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Action Economy</th>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Recovery</th>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Attack</th>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Defense</th>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Available Actions</th>
+                            <td>Boost, Counter, Interaction, Movement, Recharge, Skills</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Skills -->
+                <div class="exampleText">
+                    <!-- Arc -->
+                    <table class="skillTable">
+                        <caption id="wisp_arc">Arc</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Wisp Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The Wisp discharges energy at an entity within range.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>This ability receives a +2 bonus to Potency, and afflicts its target with stacks of Status Effect: Sundered equal to damage dealt.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <!-- Lightburst -->
+                    <table class="skillTable">
+                        <caption id="wisp_lightburst">Lightburst</caption>
+                        <tbody>
+                            <tr>
+                                <td colspan="2" scope="row">Standard Action | Wisp Ability</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Modifiers</th>
+                                <td>+ Attack | - Defense</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Description</th>
+                                <td>The wisp emits a burst of energy, bathing entities within 3 units of its location in light.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Partial Success</th>
+                                <td>Damage target at half Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full Success</th>
+                                <td>Damage target at full Potency.</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Plus</th>
+                                <td>Afflict target with Status Effect: Illuminated.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Companion Enhancements -->
+            <div class="gridbox">
+                <h4 class="sectionHead" id="companion_enhancements">Companion Enhancements</h4>
+                <p class="sectionBody">Certain Skills will modify existing Companions, empowering them greatly. These actions do not create a new companion NPC, but rather alter the stats of an existing one.</p>
+
+                <!-- Imbued Constructs -->
+                <p class="sectionSubHead" id="imbued_constructs">Imbued Constructs</p>
+                <ul class="sectionList">
+                    <li>Gain access to Secondary stats and Collegiates relating to azaian magic.</li>
+                    <li>Gain access to Free-Cast action.</li>
+                    <li>Gain access to Status Effect: Rent.</li>
+                    <li>Increase Ability Range to 25.</li>
+                    <li>Increase Action Economy to 3.</li>
+                </ul>
+
+                <!-- Invested Spirits -->
+                <p class="sectionSubHead" id="invested_spirits">Invested Spirits</p>
+                <ul class="sectionList">
+                    <li>Gain access to Status Effect: Projected.</li>
+                    <li>Increase Action Economy to 3.</li>
+                    <li>Changes to other stats based on the form the Spirit was placed in, as determined by the GM and Players.</li>
+                </ul>
+
+                <!-- Simulacra -->
+                <p class="sectionSubHead" id="simulacra">Simulacra</p>
+                <ul class="sectionList">
+                    <li>Vitality and Shield are unaffected.</li>
+                    <li>Other stats increase to mirror the Operative's if they are lower.</li>
+                    <li>Available Skills mirror that of the Operative.</li>
+                </ul>
+            </div>
+        </div>    
+    </div>
+</body>
+</html>
